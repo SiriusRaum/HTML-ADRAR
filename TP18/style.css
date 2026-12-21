@@ -117,7 +117,7 @@ footer {
 */
 
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
     header {
         background-color: #0c8df7;
 
@@ -125,7 +125,7 @@ footer {
         }
 }
 
-@media (max-width: 576px) {
+@media screen and (max-width: 576px) {
     header {
         background-color: #fbff00;
 
@@ -133,7 +133,7 @@ footer {
         }
 }
 
-@media (min-width: 390px) and (max-width: 480px) {
+@media screen and (min-width: 390px) and (max-width: 480px) {
     header {
         background-color: #ff0000;
     }
@@ -146,7 +146,7 @@ footer {
   }
 }
 
-@media (width: 667px) and (orientation: landscape) {
+@media screen and  (width: 667px) and (orientation: landscape) {
   header {
     background: linear-gradient(to right, blue, rgb(159, 12, 245)); 
   }
