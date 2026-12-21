@@ -1,0 +1,114 @@
+/*
+Exercice 1
+section {
+  border: 2px red solid;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 15px;
+  padding-bottom: 50px;
+}
+
+.box {
+  text-align: center;
+}
+
+.box p {
+  margin: 2px 0 15px 0;
+  font-size: 20px;
+}
+
+
+
+.box:nth-child(1) {
+  background-color: rgb(231, 4, 80);
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.box:nth-child(2)  {
+  background-color: purple;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.box:nth-child(3)  {
+  background-color: blue;
+  grid-column: 1;
+  grid-row: 2;
+} 
+
+Exercice 2 */
+
+section {
+  border: 2px red solid;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 15px;
+  padding-bottom: 25px;
+  padding-top: 25px
+}
+.box {
+  text-align: center;
+}
+
+.box p {
+  margin: 2px 0 15px 0;
+  font-size: 20px;
+}
+
+
+
+.box:nth-child(1) {
+  background-color: rgb(231, 4, 80);
+  grid-column: 3;
+  grid-row: 3 /span 5;
+}
+
+.box:nth-child(2)  {
+  background-color: purple;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.box:nth-child(3)  {
+  background-color: blue;
+  grid-column: 1;
+  grid-row: 2 /span 15;
+} 
+
+
+/*
+section {
+  border: 5px red solid;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 15px;
+}
+.box {
+  text-align: center;
+}
+
+.box p {
+  margin: 2px 0 15px 0;
+  font-size: 20px;
+}
+
+
+
+.box:nth-child(1) {
+  background-color: rgb(231, 4, 80);
+  grid-column: 2;
+  grid-row: 2 ;
+}
+
+.box:nth-child(2)  {
+  background-color: purple;
+  grid-column: 3;
+  grid-row: 1 /span 5;
+}
+
+.box:nth-child(3)  {
+  background-color: blue;
+  grid-column: 1;
+  grid-row: 2 /span 4;
+} 
