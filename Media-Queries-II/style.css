@@ -61,6 +61,8 @@ h1 {
 }
 
 /* À compléter : media queries 
+
+
 Téléphone*/
 
 @media screen and (min-width: 390px) and (max-width: 480px) {

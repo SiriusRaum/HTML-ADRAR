@@ -1,0 +1,246 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #84619f;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    padding-bottom: 10px;
+    background: #c8f4b8;
+    text-align: center;
+}
+
+.logo {
+    width: 50%;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0;
+    padding: 2.5vw 15px;
+    font-size: clamp(24px, 3.2vw, 38px);
+    color: #84559f;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 10% 1fr 19%;
+    gap: 20px 2.5%;
+    align-items: start;
+    padding: 15px 2%;
+}
+
+.menu,
+article,
+.galerie {
+    background: #c8f4b8;
+    border: 1px solid #222;
+    border-radius: 8px;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 18px 0;
+    padding: 0 12%;
+}
+
+.menu li {
+    margin-bottom: 6px;
+}
+
+.menu li:last-child {
+    margin-bottom: 0;
+}
+
+.menu a {
+    display: block;
+    padding: 7px 6px;
+    text-align: center;
+    background: #8c85a8;
+    color: #fff;
+    text-decoration: none;
+    font-size: clamp(12px, 1.1vw, 15px);
+    transition: background-color 0.2s ease;
+}
+
+.menu a:hover {
+    background: #736b92;
+}
+
+article {
+    margin-bottom: 20px;
+    padding: 12px;
+}
+
+article h2 {
+    margin: 10px 0 14px;
+    font-size: clamp(20px, 2vw, 26px);
+}
+
+.article-body {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px 2%;
+}
+
+.article-body img {
+    width: 42%;
+    border-radius: 4px;
+}
+
+.article-body p {
+    flex: 1;
+    margin: 0;
+    padding: 12px;
+    background: #d8f5cf;
+    border-radius: 8px;
+    font-size: clamp(13px, 1.1vw, 15px);
+    line-height: 1.45;
+}
+
+.galerie {
+    padding: 12px;
+}
+
+.galerie h2 {
+    margin: 10px 0 14px;
+    font-size: clamp(20px, 2vw, 26px);
+}
+
+.galerie img {
+    width: 90%;
+    margin: 12px auto;
+    border-radius: 4px;
+}
+
+footer {
+    padding: 20px 2%;
+    background: #c8f4b8;
+}
+
+.footer-menu ul {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-menu a {
+    display: block;
+    padding: 6px 14px;
+    background: #8c85a8;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.footer-menu a:hover {
+    background: #736b92;
+}
+
+/* =========================================================
+   Tablette (<= 1024px)
+   ========================================================= */
+@media (max-width: 1024px) {
+    .logo {
+        width: 75%;
+    }
+
+    .content {
+        grid-template-columns: 16% 1fr;
+        gap: 18px 2.5%;
+        padding: 15px 2.5%;
+    }
+
+    .galerie {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+        align-items: center;
+    }
+
+    .galerie h2 {
+        grid-column: 1 / -1;
+        margin: 4px 0;
+    }
+
+    .galerie img {
+        width: 100%;
+        margin: 0;
+    }
+}
+
+/* =========================================================
+   Mobile (<= 768px)
+   ========================================================= */
+@media (max-width: 768px) {
+    header {
+        padding-bottom: 0;
+    }
+
+    .logo {
+        width: 100%;
+    }
+
+    h1 {
+        padding: 20px 10px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 12px 3%;
+    }
+
+    .menu ul {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 12px;
+        padding: 0;
+    }
+
+    .menu li {
+        flex: 1;
+        margin-bottom: 0;
+    }
+
+    .menu a {
+        padding: 8px 4px;
+        font-size: 13px;
+    }
+
+    .article-body {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .article-body img,
+    .article-body p {
+        width: 100%;
+    }
+
+    .galerie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-menu ul {
+        justify-content: center;
+    }
+}
