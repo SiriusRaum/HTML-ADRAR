@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <!--
+  Veille GEO : 5 critères retenus 
+  1. Réponse directe : un titre en question, puis la réponse dès la première phrase.
+  2. Phrases autonomes : nommer le sujet au lieu d'écrire "il" ou "cette offre".
+  3. Données chiffrées, avec leur date et leur origine.
+  4. Formats structurés : tableaux et listes faciles à extraire.
+  5. Limites annoncées : dire aussi ce que l'offre ne fait pas.
+  Repère : Aggarwal et al., "GEO: Generative Engine Optimization", KDD 2024.
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comparatif pédagogique des hébergements web mutualisé, VPS, managé et éco-responsable : prix indicatifs, limites et public cible.">
+    <link rel="stylesheet" href="style.css">
+    <title>Comparateur d'offres d'hebergement</title>
+</head>
+ <header class="site-header">
+    <h1>Comparatif des offres d'hébergement web</h1>
+    <p>Ce comparatif présente quatre types d'hébergement web : mutualisé, VPS, managé et éco-responsable.</p>
+    <p class="notice">
+      Données fictives à usage pédagogique, datées du
+      <time datetime="2026-12-23">23 décembre 2026</time>.
+    </p>
+    <nav aria-label="Sommaire">
+      <ul>
+        <li><a href="#choisir">Choisir</a></li>
+        <li><a href="#comparatif">Comparer</a></li>
+        <li><a href="#offres">Détail des offres</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="choisir" aria-labelledby="titre-choisir">
+      <h2 id="titre-choisir">Quel hébergement choisir pour un premier site web ?</h2>
+      <p>L'hébergement mutualisé convient à la plupart des premiers sites web : un site vitrine ou un petit blog, pour environ 3 à 10 € par mois.</p>
+      <p>Le choix d'un hébergement dépend de trois critères :</p>
+      <ol>
+        <li><strong>Le trafic</strong> : le nombre de visites attendues par mois.</li>
+        <li><strong>Les compétences</strong> : la capacité à administrer un serveur Linux.</li>
+        <li><strong>Le budget</strong> : le coût mensuel et le prix au renouvellement.</li>
+      </ol>
+    </section>
+
+    <section id="comparatif" aria-labelledby="titre-comparatif">
+      <h2 id="titre-comparatif">Quelles sont les différences entre les quatre types d'hébergement ?</h2>
+      <p>Les quatre types d'hébergement diffèrent surtout par les ressources réservées, la part d'administration à la charge du client et le prix.</p>
+
+
+      <div class="table-wrapper" role="region" aria-labelledby="legende-tableau" tabindex="0">
+        <table>
+          <caption id="legende-tableau">Comparatif indicatif des hébergements web (données fictives, décembre 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Offre</th>
+              <th scope="col">Prix indicatif par mois</th>
+              <th scope="col">Administration</th>
+              <th scope="col">Principale limite</th>
+              <th scope="col">Public cible</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Mutualisé</th>
+              <td>3 à 10 €</td>
+              <td>Par l'hébergeur</td>
+              <td>Ressources partagées entre clients</td>
+              <td>Débutants, sites vitrines</td>
+            </tr>
+            <tr>
+              <th scope="row">VPS</th>
+              <td>5 à 40 €</td>
+              <td>Par le client</td>
+              <td>Compétences Linux nécessaires</td>
+              <td>Développeurs, applications web</td>
+            </tr>
+            <tr>
+              <th scope="row">Managé</th>
+              <td>30 à 150 €</td>
+              <td>Par l'hébergeur</td>
+              <td>Liberté de configuration réduite</td>
+              <td>Entreprises, boutiques en ligne</td>
+            </tr>
+            <tr>
+              <th scope="row">Éco-responsable</th>
+              <td>5 à 20 €</td>
+              <td>Variable selon l'offre</td>
+              <td>Engagements écologiques à vérifier</td>
+              <td>Associations, projets engagés</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="offres" aria-labelledby="titre-offres">
+      <h2 id="titre-offres">Détail des quatre offres d'hébergement</h2>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Qu'est-ce qu'un hébergement mutualisé ?</h3>
+          <p>Un hébergement mutualisé place plusieurs sites web sur un même serveur, qui partagent le processeur et la mémoire.</p>
+          <p>Limite : un pic de trafic sur un site voisin peut ralentir les autres sites du serveur.</p>
+        </article>
+
+        <article class="card">
+          <h3>Qu'est-ce qu'un VPS ?</h3>
+          <p>Un VPS (serveur privé virtuel) est une machine virtuelle qui dispose de ressources attribuées et d'un accès administrateur.</p>
+          <p>Limite : le client d'un VPS non managé gère lui-même les mises à jour, la sécurité et les sauvegardes.</p>
+        </article>
+
+        <article class="card">
+          <h3>Qu'est-ce qu'un hébergement managé ?</h3>
+          <p>Un hébergement managé confie à l'hébergeur les mises à jour, la surveillance et les sauvegardes du serveur.</p>
+          <p>Limite : un hébergement managé coûte plus cher et peut interdire certains logiciels.</p>
+        </article>
+
+        <article class="card">
+          <h3>Qu'est-ce qu'un hébergement éco-responsable ?</h3>
+          <p>Un hébergement éco-responsable cherche à réduire son impact environnemental, par exemple avec de l'électricité renouvelable ou un refroidissement sobre.</p>
+          <p>Limite : la mention « vert » ne prouve rien sans indicateurs publiés, comme le PUE (efficacité énergétique du centre de données).</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="titre-disponibilite">
+      <h2 id="titre-disponibilite">Que signifie une disponibilité de 99,9 % ?</h2>
+      <p>Une disponibilité de 99,9 % autorise environ 8 h 46 d'interruption par an.</p>
+      <p>Ce calcul porte sur une année de 365 jours. Le contrat de l'hébergeur précise la période mesurée et les interruptions exclues, comme les maintenances planifiées.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Travail pédagogique DWWM. Les prix et les offres sont fictifs et ne désignent aucun hébergeur réel.</p>
+  </footer>
+
+</body>
+</html>

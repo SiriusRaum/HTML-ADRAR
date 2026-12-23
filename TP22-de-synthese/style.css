@@ -1,0 +1,157 @@
+:root {
+  --texte: #3d2f2a;    /* brun doux, moins dur qu'un gris froid */
+  --fond: #fffaf5;     /* blanc crème */
+  --accent: #a8462a;   /* terracotta */
+  --accent-fonce: #7a2f1a;
+  --gris: #f8ede1;     /* beige (tu peux le renommer --fond-doux) */
+  --bordure: #ead9c8;
+  --carte: #ffffff;
+  --espace: 1rem;
+  --arrondi: 16px;
+  --ombre: 0 4px 14px rgb(122 47 26 / 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: var(--espace);
+  font-family: system-ui, sans-serif;
+  line-height: 1.7;
+  color: var(--texte);
+  background: var(--fond);
+}
+
+/* Largeur de lecture confortable */
+p, li {
+  max-width: 70ch;
+}
+
+/* Titres avec empattements : un ton plus "écrit" */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.3;
+}
+
+h1, h2 {
+  color: var(--accent-fonce);
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent-fonce);
+}
+
+/* Repère visible pour la navigation au clavier */
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Sommaire en ligne, sous forme de pastilles */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.35rem 1rem;
+  background: var(--gris);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffffff;
+  background: var(--accent);
+}
+
+.notice {
+  padding: var(--espace) 1.5rem;
+  background: var(--gris);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--arrondi);
+}
+
+/* Seul le tableau défile sur petit écran */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 40rem;
+  border-collapse: collapse;
+  background: var(--carte);
+}
+
+caption {
+  padding-bottom: 0.5rem;
+  text-align: left;
+  font-weight: bold;
+}
+
+/* Lignes horizontales seules : tableau plus léger */
+th, td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--bordure);
+  text-align: left;
+}
+
+thead th {
+  background: var(--gris);
+}
+
+/* Mobile d'abord : une seule colonne */
+.cards {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1.25rem;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre);
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: var(--espace);
+  border-top: 1px solid var(--bordure);
+}
+
+/* Tablette */
+@media (min-width: 768px) {
+  body {
+    padding: 2rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Ordinateur */
+@media (min-width: 1024px) {
+  body {
+    max-width: 75rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
