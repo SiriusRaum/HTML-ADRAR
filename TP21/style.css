@@ -1,0 +1,143 @@
+/* ===== Variables ===== */
+:root {
+  /* Couleurs */
+  --color-primary: #6d28d9;
+  --color-text: #1f2937;
+  --color-white: #ffffff;
+  --color-surface: #f3f4f6;
+  color-scheme: light dark; 
+
+  /* Espacements */
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 32px;
+  
+  --radius: 12px;
+
+  /* Valeurs qui changent selon la largeur d'écran */
+  --space-layout: var(--space-md);
+  --title-size: 2rem;
+  --columns: 1;
+}
+
+/* ===== Base ===== */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.hero a:focus-visible {
+  outline-color: var(--color-white);
+}
+
+.skip-link {
+  display: block;
+  padding: var(--space-sm) var(--space-md);
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-surface);
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ===== Hero ===== */
+.hero {
+  margin: var(--space-layout);
+  padding: calc(var(--space-layout) * 2) var(--space-layout);
+  border-radius: var(--radius);
+  text-align: center;
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.hero h1 {
+  margin: 0 0 var(--space-md);
+  font-size: var(--title-size);
+}
+
+.button {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  font-weight: 700;
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+
+/* ===== Artistes ===== */
+.artists {
+  padding: var(--space-layout);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  gap: var(--space-layout);
+}
+
+.card {
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  border-top: 6px solid var(--color-primary);
+  background: var(--color-surface);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--color-primary);
+}
+
+/* ===== Footer ===== */
+.footer {
+  padding: var(--space-md);
+  text-align: center;
+  background: var(--color-surface);
+}
+
+/* ===== Responsive : on ne change que les variables ===== */
+@media (min-width: 40em) {
+  :root {
+    --title-size: 2.5rem;
+    --columns: 2;
+  }
+}
+
+@media (min-width: 64em) {
+  :root {
+    --space-layout: var(--space-lg);
+    --title-size: 3rem;
+    --columns: 3;
+  }
+}
